@@ -680,13 +680,6 @@ The general deployment process includes:
 6. Connect the frontend with the deployed backend.
 7. Test the complete application.
 8. Verify the application on desktop and mobile devices.
-
-## 🌐 Live Demo
-
-```text
-Live Demo: YOUR_DEPLOYED_URL
-```
-
 ---
 
 # 📚 Learning Outcomes
